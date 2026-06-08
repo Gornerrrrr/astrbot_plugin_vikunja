@@ -1,9 +1,9 @@
 name: astrbot_plugin_vikunja
 display_name: Vikunja 看板联动
 author: GoNull
-version: "1.0.0"
-desc: "通过自然语言将任务自动同步到 Vikunja 看板，支持 LLM Function Calling 创建、查询与完成待办任务。"
-short_desc: "聊天即可管理 Vikunja 看板任务，支持 AI 自动排程"
+version: "2.0.0"
+desc: "通过自然语言将任务自动同步到 Vikunja 看板，支持 AI 自动排程、二次确认、智能时间推理、动态项目路由与多维模糊查询。"
+short_desc: "AI 驱动的 Vikunja 看板管理，支持自动排程、二次确认与多维查询"
 repo: "https://github.com/Gornerrrrr/astrbot_plugin_vikunja"
 support_platforms:
   - aiocqhttp

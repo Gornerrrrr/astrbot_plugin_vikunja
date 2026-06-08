@@ -12,9 +12,27 @@
     "hint": "在 Vikunja 用户设置中生成 API Token"
   },
   "default_project_id": {
-    "description": "默认写入的项目 ID",
+    "description": "默认写入的项目 ID（Inbox 兜底备用）",
     "type": "int",
     "default": 1,
     "hint": "未指定项目时的默认项目 ID，通常第一个项目 ID 为 1"
+  },
+  "project_mappings": {
+    "description": "语义分类名到真实项目 ID 的映射",
+    "type": "string",
+    "default": "{}",
+    "hint": "示例：{\"工作\": 2, \"生活\": 3, \"学习\": 4}"
+  },
+  "default_category": {
+    "description": "项目兜底分类名称",
+    "type": "string",
+    "default": "Inbox",
+    "hint": "当项目分类匹配失败时使用的兜底分类名"
+  },
+  "session_timeout_minutes": {
+    "description": "暂存区超时时间（分钟）",
+    "type": "int",
+    "default": 5,
+    "hint": "超过此时间未确认的暂存任务将被自动清除"
   }
 }
