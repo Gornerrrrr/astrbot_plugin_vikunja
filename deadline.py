@@ -27,7 +27,7 @@ class DeadlineCalculator:
         else:
             return ("", "")
 
-        due_date_iso = end.strftime("%Y-%m-%dT23:59:59")
+        due_date_iso = end.strftime("%Y-%m-%dT23:59:59Z")
         return (due_date_iso, label)
 
     @staticmethod

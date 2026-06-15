@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import time
 from enum import Enum
+from typing import List, Optional
 
 from pydantic import BaseModel, Field
 
@@ -40,6 +41,8 @@ class StagedTask(BaseModel):
     time_horizon: TimeHorizonEnum = Field(default=TimeHorizonEnum.specified, description="时间标签")
     description: str = Field(default="", description="任务补充描述或截止时间")
     raw_text: str = Field(default="", description="用户原始输入文本")
+    inferred_labels: List[str] = Field(default_factory=list, description="AI 动态提取的行业/技术关键词")
+    inferred_stage: Optional[str] = Field(default=None, description="AI 动态提取的阶段关键词，如 测试/加工/设计")
     timestamp: float = Field(default_factory=time.time, frozen=True)
 
 

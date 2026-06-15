@@ -16,7 +16,7 @@ class QueryEngine:
     async def execute(self, filters: QueryFilters, project_router: ProjectRouter) -> str:
         project_id: int | None = None
         if filters.project_name:
-            project_id = project_router.resolve(filters.project_name)
+            project_id = await project_router.resolve(filters.project_name)
 
         tasks: list[dict] = []
         if project_id is not None:
